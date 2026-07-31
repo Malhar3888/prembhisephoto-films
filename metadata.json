@@ -1,0 +1,6 @@
+{
+  "name": "Prem Bhise Photo & Films",
+  "description": "Ultra-luxury cinematic wedding photography & filmmaking experience with editorial galleries, booking engine, client portal, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
